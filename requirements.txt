@@ -1,0 +1,10 @@
+# Core dependencies
+Pillow
+pandas
+
+# API mode — install whichever provider you use (pick one or more)
+anthropic                # For Claude (Anthropic) — pip install anthropic
+# openai                 # For GPT (OpenAI) or compatible APIs — pip install openai
+# google-generativeai    # For Gemini (Google AI Studio, FREE tier) — pip install google-generativeai
+
+# streamlit  # DEPRECATED — replaced by static HTML output (scripts/generate_report.py)

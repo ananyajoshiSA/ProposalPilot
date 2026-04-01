@@ -1,0 +1,31 @@
+# Secrets — never commit these
+.env
+.env.local
+
+# Claude Code local settings (may contain API keys)
+.claude/settings.local.json
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Output files (generated, not committed)
+output_results/*/
+output_results/index.html
+
+# Screenshots (user uploads, not committed)
+upwork_ss/*.png
+upwork_ss/*.jpg
+upwork_ss/*.jpeg
+upwork_ss/*.webp
+
+# Personal dossier files (only TEMPLATE is committed)
+input_dossier/*.json
+!input_dossier/TEMPLATE_dossier.json
+input_dossier/*.pdf
+input_dossier/*.jpg
+input_dossier/*.png
